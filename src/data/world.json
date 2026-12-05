@@ -1,0 +1,125 @@
+{
+  "units": "mm",
+  "cubemap": ["Cubemap/right.png", "Cubemap/left.png", "Cubemap/top.png", "Cubemap/bottom.png", "Cubemap/front.png", "Cubemap/back.png"],
+  "objects": [
+    {
+      "id": "floor",
+      "asset": "parquet.jpg",
+      "position": [0, 0, 0],
+      "rotationDeg": [0, 0, 0],
+      "size": [160000, 220000],
+      "repeat": [80, 110]
+    },
+    {
+      "id": "tree-anchor",
+      "asset": "xmastree.glb",
+      "position": [0, -2075, -13000],
+      "rotationDeg": [0, 0, 0],
+      "height": 36000
+    },
+    {
+      "id": "book-left",
+      "asset": "bookleft.glb",
+      "position": [-108, 0, 0],
+      "rotationDeg": [0, 0, 0],
+      "scale": 53.892
+    },
+    {
+      "id": "book-right",
+      "asset": "bookright.glb",
+      "position": [-2048, 0, 0],
+      "rotationDeg": [0, 0, 0],
+      "scale": 53.892
+    },
+    {
+      "id": "rocking-horse",
+      "asset": "woodenhorse.glb",
+      "position": [-16000, 0, -2000],
+      "rotationDeg": [0, 60, 0],
+      "height": 5000,
+      "collider": true
+    },
+    {
+      "id": "snow-globe",
+      "asset": "snowglobe.glb",
+      "position": [15000, 0, -3000],
+      "rotationDeg": [0, -25, 0],
+      "height": 5000,
+      "collider": true
+    },
+    {
+      "id": "left-fist",
+      "asset": "lefthand.glb",
+      "controller": "left",
+      "position": [0, 0, 0],
+      "rotationDeg": [0, 0, 0],
+      "node": "Stylized_Male_Hand.004",
+      "height": 80
+    },
+    {
+      "id": "right-fist",
+      "asset": "righthand.glb",
+      "controller": "right",
+      "position": [0, 0, 0],
+      "rotationDeg": [0, 0, 0],
+      "node": "Stylized_Male_Hand.005",
+      "height": 80
+    },
+    {
+      "id": "parallax-backdrop",
+      "asset": "paralax scence.glb",
+      "node": "IMG_6431 (1)",
+      "position": [0, 19740, -100000],
+      "rotationDeg": [0, 0, 0],
+      "height": 39560
+    },
+    {
+      "id": "parallax-castles",
+      "asset": "paralax scence.glb",
+      "node": "замкі",
+      "position": [0, 19210, -96000],
+      "rotationDeg": [0, 0, 0],
+      "height": 38980
+    },
+    {
+      "id": "parallax-gifts",
+      "asset": "paralax scence.glb",
+      "node": "подаркі",
+      "position": [51420, 12920, -92000],
+      "rotationDeg": [0, 0, 0],
+      "height": 26680
+    },
+    {
+      "id": "parallax-smoke",
+      "asset": "paralax scence.glb",
+      "node": "дымок",
+      "position": [0, 3730, -88000],
+      "rotationDeg": [0, 0, 0],
+      "height": 8500
+    },
+    {
+      "id": "parallax-tapestries",
+      "asset": "paralax scence.glb",
+      "node": "гобелены",
+      "position": [25270, 25350, -84000],
+      "rotationDeg": [0, 0, 0],
+      "height": 28740
+    },
+    {
+      "id": "parallax-columns",
+      "asset": "paralax scence.glb",
+      "node": "колонны отеьно",
+      "position": [19190, 6320, -80000],
+      "rotationDeg": [0, 0, 0],
+      "height": 12720
+    },
+    {
+      "id": "parallax-candelabra",
+      "asset": "paralax scence.glb",
+      "node": "канділябры отдельно",
+      "position": [52340, 25440, -76000],
+      "rotationDeg": [0, 0, 0],
+      "height": 29120
+    }
+  ]
+}

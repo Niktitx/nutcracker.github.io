@@ -1,0 +1,11 @@
+import './components/toy-hand.js';
+import './components/keyboard-walk.js';
+import './components/world-loader.js';
+import './components/track-debug.js';
+import './components/text-panel.js';
+import './components/menu-panel.js';
+import './systems/game-loop.js';
+import './systems/audio.js';
+import './systems/enemies.js';
+import './systems/story.js';
+import './systems/menu.js';

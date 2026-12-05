@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Cubemap/back.png",
+    "path": "/assets/Cubemap/back.png"
+  },
+  {
+    "name": "Cubemap/bottom.png",
+    "path": "/assets/Cubemap/bottom.png"
+  },
+  {
+    "name": "Cubemap/equirectangular_2to1.png",
+    "path": "/assets/Cubemap/equirectangular_2to1.png"
+  },
+  {
+    "name": "Cubemap/front.png",
+    "path": "/assets/Cubemap/front.png"
+  },
+  {
+    "name": "Cubemap/left.png",
+    "path": "/assets/Cubemap/left.png"
+  },
+  {
+    "name": "Cubemap/right.png",
+    "path": "/assets/Cubemap/right.png"
+  },
+  {
+    "name": "Cubemap/top.png",
+    "path": "/assets/Cubemap/top.png"
+  },
+  {
+    "name": "Developers.png",
+    "path": "/assets/Developers.png"
+  },
+  {
+    "name": "Girl.glb",
+    "path": "/assets/Girl.glb"
+  },
+  {
+    "name": "Menu/Главный экран шарманка.png",
+    "path": "/assets/Menu/%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D1%8B%D0%B8%CC%86%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%20%D1%88%D0%B0%D1%80%D0%BC%D0%B0%D0%BD%D0%BA%D0%B0.png"
+  },
+  {
+    "name": "Menu/Настройки.png",
+    "path": "/assets/Menu/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%CC%86%D0%BA%D0%B8.png"
+  },
+  {
+    "name": "Menu/Пауза.png",
+    "path": "/assets/Menu/%D0%9F%D0%B0%D1%83%D0%B7%D0%B0.png"
+  },
+  {
+    "name": "Menu/Пунктир.png",
+    "path": "/assets/Menu/%D0%9F%D1%83%D0%BD%D0%BA%D1%82%D0%B8%D1%80.png"
+  },
+  {
+    "name": "Menu/Фишки для уровней.png",
+    "path": "/assets/Menu/%D0%A4%D0%B8%D1%88%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D1%83%D1%80%D0%BE%D0%B2%D0%BD%D0%B5%D0%B8%CC%86.png"
+  },
+  {
+    "name": "Sounds/the-tree-creaks-in-the-wind.mp3",
+    "path": "/assets/Sounds/the-tree-creaks-in-the-wind.mp3"
+  },
+  {
+    "name": "Sounds/бой с королем.mp3",
+    "path": "/assets/Sounds/%D0%B1%D0%BE%D0%B9%20%D1%81%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%BC.mp3"
+  },
+  {
+    "name": "Sounds/вступление.mp3",
+    "path": "/assets/Sounds/%D0%B2%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5.mp3"
+  },
+  {
+    "name": "Sounds/грызут дерево.mp3",
+    "path": "/assets/Sounds/%D0%B3%D1%80%D1%8B%D0%B7%D1%83%D1%82%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE.mp3"
+  },
+  {
+    "name": "Sounds/деревянеет щелкунчик.mp3",
+    "path": "/assets/Sounds/%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8F%D0%BD%D0%B5%D0%B5%D1%82%20%D1%89%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA.mp3"
+  },
+  {
+    "name": "Sounds/долгий писк.mp3",
+    "path": "/assets/Sounds/%D0%B4%D0%BE%D0%BB%D0%B3%D0%B8%D0%B9%20%D0%BF%D0%B8%D1%81%D0%BA.mp3"
+  },
+  {
+    "name": "Sounds/заводная игрушка.mp3",
+    "path": "/assets/Sounds/%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%BA%D0%B0.mp3"
+  },
+  {
+    "name": "Sounds/звон игрушек на елке.mp3",
+    "path": "/assets/Sounds/%D0%B7%D0%B2%D0%BE%D0%BD%20%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%B5%D0%BA%20%D0%BD%D0%B0%20%D0%B5%D0%BB%D0%BA%D0%B5.mp3"
+  },
+  {
+    "name": "Sounds/звук звона игрушек на елке.mp3",
+    "path": "/assets/Sounds/%D0%B7%D0%B2%D1%83%D0%BA%20%D0%B7%D0%B2%D0%BE%D0%BD%D0%B0%20%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%B5%D0%BA%20%D0%BD%D0%B0%20%D0%B5%D0%BB%D0%BA%D0%B5.mp3"
+  },
+  {
+    "name": "Sounds/камин.mp3",
+    "path": "/assets/Sounds/%D0%BA%D0%B0%D0%BC%D0%B8%D0%BD.mp3"
+  },
+  {
+    "name": "Sounds/классикаподкамин.mp3",
+    "path": "/assets/Sounds/%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D0%BA%D0%B0%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D0%BC%D0%B8%D0%BD.mp3"
+  },
+  {
+    "name": "Sounds/магия появление щелкунчика.mp3",
+    "path": "/assets/Sounds/%D0%BC%D0%B0%D0%B3%D0%B8%D1%8F%20%D0%BF%D0%BE%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%89%D0%B5%D0%BB%D0%BA%D1%83%D0%BD%D1%87%D0%B8%D0%BA%D0%B0.mp3"
+  },
+  {
+    "name": "Sounds/новогоднийджаз.mp3",
+    "path": "/assets/Sounds/%D0%BD%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE%D0%B4%D0%BD%D0%B8%D0%B9%D0%B4%D0%B6%D0%B0%D0%B7.mp3"
+  },
+  {
+    "name": "Sounds/оживает заводная игрушка.mp3",
+    "path": "/assets/Sounds/%D0%BE%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D1%82%20%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%BA%D0%B0.mp3"
+  },
+  {
+    "name": "Sounds/орда мышей.mp3",
+    "path": "/assets/Sounds/%D0%BE%D1%80%D0%B4%D0%B0%20%D0%BC%D1%8B%D1%88%D0%B5%D0%B9.mp3"
+  },
+  {
+    "name": "Sounds/орешкимакадамияэ.mp3",
+    "path": "/assets/Sounds/%D0%BE%D1%80%D0%B5%D1%88%D0%BA%D0%B8%D0%BC%D0%B0%D0%BA%D0%B0%D0%B4%D0%B0%D0%BC%D0%B8%D1%8F%D1%8D.mp3"
+  },
+  {
+    "name": "Sounds/падение дров.mp3",
+    "path": "/assets/Sounds/%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D1%80%D0%BE%D0%B2.mp3"
+  },
+  {
+    "name": "Sounds/писк мыши.mp3",
+    "path": "/assets/Sounds/%D0%BF%D0%B8%D1%81%D0%BA%20%D0%BC%D1%8B%D1%88%D0%B8.mp3"
+  },
+  {
+    "name": "Sounds/появление короля мышей.mp3",
+    "path": "/assets/Sounds/%D0%BF%D0%BE%D1%8F%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8F%20%D0%BC%D1%8B%D1%88%D0%B5%D0%B9.mp3"
+  },
+  {
+    "name": "Sounds/скрип дерева.mp3",
+    "path": "/assets/Sounds/%D1%81%D0%BA%D1%80%D0%B8%D0%BF%20%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%B0.mp3"
+  },
+  {
+    "name": "Sounds/страница2.mp3",
+    "path": "/assets/Sounds/%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B02.mp3"
+  },
+  {
+    "name": "Sounds/страница3.mp3",
+    "path": "/assets/Sounds/%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B03.mp3"
+  },
+  {
+    "name": "Sounds/страничка.mp3",
+    "path": "/assets/Sounds/%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%87%D0%BA%D0%B0.mp3"
+  },
+  {
+    "name": "Sounds/фанфары замок.mp3",
+    "path": "/assets/Sounds/%D1%84%D0%B0%D0%BD%D1%84%D0%B0%D1%80%D1%8B%20%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA.mp3"
+  },
+  {
+    "name": "bookleft.glb",
+    "path": "/assets/bookleft.glb"
+  },
+  {
+    "name": "bookright.glb",
+    "path": "/assets/bookright.glb"
+  },
+  {
+    "name": "lefthand.glb",
+    "path": "/assets/lefthand.glb"
+  },
+  {
+    "name": "nutcracker.glb",
+    "path": "/assets/nutcracker.glb"
+  },
+  {
+    "name": "paralax scence.glb",
+    "path": "/assets/paralax%20scence.glb"
+  },
+  {
+    "name": "parquet.jpg",
+    "path": "/assets/parquet.jpg"
+  },
+  {
+    "name": "rat npc.glb",
+    "path": "/assets/rat%20npc.glb"
+  },
+  {
+    "name": "righthand.glb",
+    "path": "/assets/righthand.glb"
+  },
+  {
+    "name": "snowglobe.glb",
+    "path": "/assets/snowglobe.glb"
+  },
+  {
+    "name": "three_mouse_king.glb",
+    "path": "/assets/three_mouse_king.glb"
+  },
+  {
+    "name": "woodenhorse.glb",
+    "path": "/assets/woodenhorse.glb"
+  },
+  {
+    "name": "xmastree.glb",
+    "path": "/assets/xmastree.glb"
+  }
+]

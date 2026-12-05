@@ -1,0 +1,17 @@
+{
+  "name": "vr-hackathon",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "check": "tsc --noEmit -p jsconfig.json",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
+    "eslint": "^10.16.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

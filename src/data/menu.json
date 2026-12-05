@@ -1,0 +1,37 @@
+{
+  "width": 1.6,
+  "distance": 1.5,
+  "settingsKey": "nutcracker-vr-settings",
+  "sounds": {
+    "click": "Sounds/страница3.mp3",
+    "play": "Sounds/вступление.mp3"
+  },
+  "screens": {
+    "main": {
+      "image": "Menu/Главный экран шарманка.png",
+      "inset": { "image": "Developers.png", "rect": [300, 215, 1090, 490] },
+      "items": [
+        { "action": "play", "rect": [612, 705, 446, 170] },
+        { "action": "view", "rect": [382, 750, 140, 140] },
+        { "action": "settings", "rect": [1165, 752, 140, 140] }
+      ]
+    },
+    "pause": {
+      "image": "Menu/Пауза.png",
+      "items": [
+        { "action": "resume", "rect": [455, 345, 625, 145] },
+        { "action": "settings", "rect": [480, 515, 575, 140] },
+        { "action": "exit", "rect": [505, 685, 525, 140] }
+      ]
+    },
+    "settings": {
+      "image": "Menu/Настройки.png",
+      "items": [
+        { "action": "volume", "rect": [560, 425, 480, 100] },
+        { "action": "dev", "rect": [460, 540, 520, 95] },
+        { "action": "view", "rect": [920, 685, 220, 110] },
+        { "action": "back", "rect": [695, 820, 150, 145] }
+      ]
+    }
+  }
+}

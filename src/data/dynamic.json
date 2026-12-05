@@ -1,0 +1,47 @@
+{
+  "units": "mm",
+  "events": {
+    "controls-off": {
+      "type": "controls",
+      "move": false
+    },
+    "controls-on": {
+      "type": "controls",
+      "move": true
+    }
+  },
+  "objects": [
+    {
+      "id": "mary",
+      "asset": "Girl.glb",
+      "height": 9000,
+      "eyeNode": "Sphere",
+      "position": [0, 0, 8780],
+      "rotationDeg": [0, 180, 0],
+      "hitbox": [6000, 9000, 6000],
+      "speed": 2000,
+      "controlled": false,
+      "active": true,
+      "playable": true,
+      "hands": false
+    },
+    {
+      "id": "nutcracker",
+      "asset": "nutcracker.glb",
+      "node": "Nutcracker_RIG",
+      "height": 1800,
+      "eyeNode": "eye white",
+      "position": [4200, 901, 900],
+      "rotationDeg": [-90, 0, 0],
+      "hitbox": [370, 1250, 370],
+      "speed": 2200,
+      "controlled": true,
+      "active": false,
+      "playable": true,
+      "hands": true,
+      "animated": true,
+      "bounds": [-8200, 8200, -4900, 4900]
+    }
+  ],
+  "tracks": []
+}
