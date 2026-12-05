@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nutcracker VR</title>
+    <script src="/nutcracker.github.io/vendor/aframe.min.js"></script>
+    <script type="module" crossorigin src="/nutcracker.github.io/assets/index-D800h4N_.js"></script>
+  </head>
+  <body>
+    <a-scene
+      xr-mode-ui="XRMode: vr"
+      renderer="antialias: true; colorManagement: true; multiviewStereo: true; highRefreshRate: true; foveationLevel: 1; sortTransparentObjects: true"
+      world-loader
+    >
+      <a-entity id="room"></a-entity>
+      <a-light type="ambient" color="#fff4e3" intensity="1.15"></a-light>
+      <a-light type="directional" position="3 7 4" intensity="1.6"></a-light>
+
+      <a-entity id="rig" keyboard-walk>
+        <a-camera far="1000" position="0 1.6 0" wasd-controls-enabled="false"></a-camera>
+        <a-entity id="leftHand" meta-touch-controls="hand: left; model: false">
+        </a-entity>
+        <a-entity id="rightHand" meta-touch-controls="hand: right; model: false">
+        </a-entity>
+      </a-entity>
+    </a-scene>
+  </body>
+</html>
